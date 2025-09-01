@@ -1,0 +1,18 @@
+# fastapi packages:
+uvicorn
+fastapi
+pydantic
+pydantic_settings
+python-multipart
+# websockets
+
+# services packages:
+ultralytics
+shapely
+
+# video processing packages:
+opencv-python
+Pillow
+
+# system monitoring:
+psutil
